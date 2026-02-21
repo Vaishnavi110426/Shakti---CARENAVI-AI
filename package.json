@@ -1,0 +1,21 @@
+{
+  "name": "carenavi-blockchain-mvp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CareNavi AI MVP blockchain module (Hardhat + Solidity + web3.py integration)",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "harness": "hardhat run scripts/harness.js",
+    "frontend:install": "cd frontend && npm install",
+    "frontend:dev": "cd frontend && npm run dev -- --host 0.0.0.0 --port 5500",
+    "frontend:build": "cd frontend && npm run build"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.10"
+  }
+}

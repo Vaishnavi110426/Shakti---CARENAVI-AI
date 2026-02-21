@@ -1,0 +1,22 @@
+=5001 : The term '=5001' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:28
++ cd 'd:\carenav-a127.0.0.1 - - [20/Feb/2026 22:19:22] "GET /health HTTP/1.1" 200 -
+                     ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (=5001:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+=http://127.0.0.1:8545 : The term '=http://127.0.0.1:8545' is not recognized as the name of a cmdlet, function, script 
+file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct 
+and try again.
+At line:1 char:37
++ cd 'd:\carenav-ai-verify'; ='5001'; ='http://127.0.0.1:8545'; & 'd:\c ...
++                                     ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (=http://127.0.0.1:8545:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://172.16.2.180:5001
+Press CTRL+C to quit
